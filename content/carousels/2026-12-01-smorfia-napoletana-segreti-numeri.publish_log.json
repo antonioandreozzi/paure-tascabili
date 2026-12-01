@@ -3,9 +3,16 @@
   "slug": "smorfia-napoletana-segreti-numeri",
   "hook": "Lo sapevi? Nella Smorfia napoletana il 90 significa proprio 'la paura'",
   "slides_count": 10,
-  "fb_post_id": "680037628515928_122198567888853578",
-  "ig_post_id": null,
+  "fb_post_id": "680037628515928_122198565908853578",
+  "ig_post_id": "17993968295869899",
   "th_post_id": null,
+  "duplicate_publish_incident": {
+    "cause": "GitHub Actions workflow .github/workflows/publish-carousel.yml auto-triggered on push of this carousel's JSON and re-ran the full publish pipeline independently of the manual PASS 6 steps, duplicating every post.",
+    "duplicate_fb_post_id": "680037628515928_122198567888853578",
+    "duplicate_ig_post_id": "17899203312427227",
+    "threads_ci_error": "Threads access token expired on 2026-11-12; CI Threads publish step failed with OAuthException code 190.",
+    "action_needed": "A human should review and delete one of the two duplicate Facebook posts and one of the two duplicate Instagram posts, refresh the expired THREADS_TOKEN GitHub secret, and resolve the overlap between the manual PASS 6 publish steps and the automated publish-carousel.yml workflow to prevent future duplicates."
+  },
   "images": [
     "public/carousels/2026-12-01-smorfia-napoletana-segreti-numeri/slide-01.png",
     "public/carousels/2026-12-01-smorfia-napoletana-segreti-numeri/slide-02.png",

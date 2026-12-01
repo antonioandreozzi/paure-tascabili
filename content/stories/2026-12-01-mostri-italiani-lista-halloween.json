@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-01",
+  "slug": "mostri-italiani-lista-halloween",
+  "category": "INVITI ALL'AZIONE",
+  "hook": "Salva questa lista e usala per il prossimo Halloween",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "5 mostri italiani da salvare per Halloween",
+      "subtitle": "Lista pratica con leggende vere, regione per regione"
+    },
+    {
+      "type": "content",
+      "text": "L'ORCO delle fiabe italiane non si limita a spaventare: nella tradizione popolare mangia i bambini disobbedienti."
+    },
+    {
+      "type": "content",
+      "text": "KRAMPUS (o Klaubauf): in Alto Adige accompagna San Nicola il 5-6 dicembre e punisce chi si è comportato male."
+    },
+    {
+      "type": "content",
+      "text": "JANAS: le fate della Sardegna vivono nelle domus de janas, le antiche tombe scavate nella roccia migliaia di anni fa."
+    },
+    {
+      "type": "content",
+      "text": "MOMMOTTI: in Sardegna spaventa i bambini con un lungo mantello nero col cappuccio che nasconde il volto."
+    },
+    {
+      "type": "content",
+      "text": "SCAZZAMURRIEDDHRU: nel Salento vive nei granai con un cappuccio a punta; senza di esso perde ogni potere."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

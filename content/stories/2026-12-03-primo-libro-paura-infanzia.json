@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-03",
+  "slug": "primo-libro-paura-infanzia",
+  "category": "DOMANDE E SONDAGGI",
+  "hook": "Quando hai letto un libro spaventoso per la prima volta?",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Qual è il tuo primo libro di paura?",
+      "subtitle": "Quello che ti ha fatto dormire con la luce accesa"
+    },
+    {
+      "type": "content",
+      "text": "Mondadori portò Piccoli Brividi di R.L. Stine in Italia nel 1995, con il titolo che sostituiva l'originale Goosebumps."
+    },
+    {
+      "type": "content",
+      "text": "Un dettaglio che pochi ricordano: le pagine dell'edizione italiana avevano i bordi verde fluo, assenti nell'originale USA."
+    },
+    {
+      "type": "content",
+      "text": "La serie ha accompagnato lettori tra i 7 e gli 11 anni, avvicinando alla lettura moltissimi bambini, soprattutto maschi."
+    },
+    {
+      "type": "content",
+      "text": "Stine evitava apposta la violenza reale: voleva una paura 'leggera', da richiudere nel libro a fine pagina."
+    },
+    {
+      "type": "content",
+      "text": "Una psicologa di Unobravo spiega perché funziona: nei libri la paura è rappresentata e controllabile, non reale."
+    },
+    {
+      "type": "content",
+      "text": "Il mostro di carta dà forma a emozioni ancora senza nome, come il buio o la paura di restare soli."
+    },
+    {
+      "type": "content",
+      "text": "Lo diceva lo stesso Stine: 'Ai bambini piace avere paura, ma non troppa paura'."
+    },
+    {
+      "type": "content",
+      "text": "E tu? Qual è stato il primo libro che ti ha fatto davvero paura da bambino o bambina?"
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-04",
+  "slug": "numero-17-sfortuna-italia",
+  "category": "LO SAPEVI CHE...",
+  "hook": "Lo sapevi che il numero 17 porta sfortuna in Italia per ragioni matematiche?",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Perché il 17 porta sfortuna in Italia",
+      "subtitle": "Un mistero che arriva dall'antica Roma"
+    },
+    {
+      "type": "content",
+      "text": "In Italia non è il 13 il numero temuto come altrove, ma il 17: qui è lui il vero numero sfortunato."
+    },
+    {
+      "type": "content",
+      "text": "La spiegazione più diffusa: in numeri romani 17 si scrive XVII. Riordinando le lettere si ottiene VIXI."
+    },
+    {
+      "type": "content",
+      "text": "In latino VIXI significa 'ho vissuto', cioè al passato: 'sono morto'. Si leggeva sulle lapidi romane."
+    },
+    {
+      "type": "content",
+      "text": "Nella Smorfia napoletana il 17 è 'a disgrazia', il numero infausto per eccellenza nel gioco del lotto."
+    },
+    {
+      "type": "content",
+      "text": "Ancora oggi alcuni aerei italiani (come un tempo Alitalia) saltano la fila 17, insieme alla 13."
+    },
+    {
+      "type": "content",
+      "text": "Curiosità: nei paesi anglosassoni si teme il 13, mentre nella Cabbala ebraica il 17 è un numero positivo."
+    },
+    {
+      "type": "content",
+      "text": "Venerdì 17 è doppiamente temuto: unisce il 17 al venerdì, giorno della crocifissione nella tradizione cristiana."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-05",
+  "slug": "mese-piu-leggendario-italia",
+  "category": "QUIZ E INDOVINELLI",
+  "hook": "Quiz: qual è il mese più ricco di leggende nel calendario italiano?",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Quiz: il mese più leggendario d'Italia",
+      "subtitle": "4 indizi, una sola risposta. Pronto a indovinare?"
+    },
+    {
+      "type": "content",
+      "text": "INDIZIO 1: i Romani dedicavano giorni di festa e regole rovesciate al dio Saturno: erano i Saturnali"
+    },
+    {
+      "type": "content",
+      "text": "INDIZIO 2: il 13 una martire siciliana del 304 d.C. porta regali ai bambini di Veneto, Lombardia e Friuli"
+    },
+    {
+      "type": "content",
+      "text": "INDIZIO 3: in Trentino-Alto Adige, la notte tra il 5 e il 6, arriva una creatura cornuta: il Krampus"
+    },
+    {
+      "type": "content",
+      "text": "INDIZIO 4: nel 1223, a Greccio (Rieti), San Francesco d'Assisi allestì il primo presepe vivente della storia"
+    },
+    {
+      "type": "content",
+      "text": "La risposta è DICEMBRE: riti pagani, santi del Sud e creature alpine convivono in appena 31 giorni"
+    },
+    {
+      "type": "content",
+      "text": "Il motivo: il cristianesimo sovrappose le sue feste ai riti pagani del solstizio d'inverno, già centrale per i Romani"
+    },
+    {
+      "type": "content",
+      "text": "Leggenda popolare: se un bambino la vede portare i doni, Santa Lucia gli getta la cenere negli occhi per punirlo"
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

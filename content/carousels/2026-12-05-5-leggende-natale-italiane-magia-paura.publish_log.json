@@ -4,6 +4,7 @@
   "hook": "5 leggende e tradizioni di Natale italiane che uniscono magia e un pizzico di paura",
   "slides_count": 10,
   "fb_post_id": "680037628515928_122199041990853578",
+  "fb_post_id_duplicate_warning": "ATTENZIONE: pubblicazione duplicata su Facebook. Un secondo post identico è stato creato automaticamente dal workflow GitHub Actions 'Pubblica Carosello su Meta' (fb_post_id: 680037628515928_122199044762853578), scattato al push del JSON. Verificare manualmente la Pagina Facebook ed eliminare il post duplicato.",
   "ig_post_id": "17914302228668829",
   "th_post_id": null,
   "images": [

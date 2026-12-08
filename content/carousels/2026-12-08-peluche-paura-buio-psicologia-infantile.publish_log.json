@@ -3,9 +3,11 @@
   "slug": "peluche-paura-buio-psicologia-infantile",
   "hook": "Il peluche che vince la paura del buio: cosa dice la scienza",
   "slides_count": 10,
-  "fb_post_id": "680037628515928_122199426848853578",
-  "ig_post_id": null,
+  "fb_post_id": "680037628515928_122199425228853578",
+  "ig_post_id": "18060675077601511",
   "th_post_id": null,
+  "duplicate_fb_post_id": "680037628515928_122199426848853578",
+  "duplicate_note": "GitHub Action 'Pubblica Carosello su Meta' ha ripubblicato automaticamente su Facebook in seguito al push del JSON, creando un post duplicato. La sua pubblicazione Instagram è invece fallita (nessun duplicato IG).",
   "images": [
     "public/carousels/2026-12-08-peluche-paura-buio-psicologia-infantile/slide-01.png",
     "public/carousels/2026-12-08-peluche-paura-buio-psicologia-infantile/slide-02.png",

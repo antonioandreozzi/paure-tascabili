@@ -1,5 +1,5 @@
 {
-  "next_hook_id": 88,
+  "next_hook_id": 89,
   "total_hooks": 1000,
   "used_hooks": [
     1,
@@ -88,6 +88,7 @@
     84,
     85,
     86,
-    87
+    87,
+    88
   ]
 }

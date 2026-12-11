@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-11",
+  "slug": "genitori-gestire-paura-figli",
+  "category": "INVITI ALL'AZIONE",
+  "hook": "Manda questo a un genitore che non sa come gestire la paura dei figli",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Manda questo a chi non sa gestire le paure dei figli",
+      "subtitle": "7 consigli veri degli psicologi infantili, da oggi"
+    },
+    {
+      "type": "content",
+      "text": "Errore comune: dire 'non avere paura'. Non rassicura, può confermare che il pericolo esiste. Meglio validare l'emozione."
+    },
+    {
+      "type": "content",
+      "text": "Le rassicurazioni razionali spesso non bastano. Un bambino spaventato ha bisogno di sentirsi capito, non convinto con la logica."
+    },
+    {
+      "type": "content",
+      "text": "Le paure cambiano con l'età: a 1-3 anni sono per cose concrete (rumori, separazione), dai 3 anni arrivano mostri e fantasmi."
+    },
+    {
+      "type": "content",
+      "text": "Non criticare la paura per toglierla: aiuta invece ad affrontarla a piccoli passi, senza evitare sempre la situazione temuta."
+    },
+    {
+      "type": "content",
+      "text": "La tua calma conta: se il genitore resta tranquillo davanti a ciò che spaventa, il bambino impara che si può gestire."
+    },
+    {
+      "type": "content",
+      "text": "Fai domande aperte invece di chiedere 'hai paura del buio?'. Chiedi 'come ti senti quando è buio?' per farlo esprimere."
+    },
+    {
+      "type": "content",
+      "text": "Quasi tutte le paure infantili passano da sole col tempo. Se bloccano scuola, sonno o vita quotidiana, parla con uno psicologo."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

@@ -4,8 +4,9 @@
   "hook": "Come preparare un bambino ai botti di Capodanno senza spaventarlo: guida in 7 passi",
   "slides_count": 10,
   "fb_post_id": "680037628515928_122199913724853578",
-  "ig_post_id": null,
+  "ig_post_id": "18112138130343379",
   "th_post_id": null,
+  "threads_error": "Pubblicazione Threads fallita: 'Error validating access token: Session has expired on Thursday, 12-Nov-26 06:47:14 PST' (OAuthException, code 190). Il secret THREADS_TOKEN del repository è scaduto dal 12 novembre 2026 e va rigenerato: nessun carosello ha pubblicato su Threads da allora.",
   "images": [
     "public/carousels/2026-12-12-botti-capodanno-bambini-guida-7-passi/slide-01.png",
     "public/carousels/2026-12-12-botti-capodanno-bambini-guida-7-passi/slide-02.png",

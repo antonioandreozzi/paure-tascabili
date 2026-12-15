@@ -3,8 +3,11 @@
   "slug": "leggenda-munaciello-10-slide",
   "hook": "La leggenda del Munaciello: lo spiritello di Napoli raccontata in 10 slide",
   "slides_count": 10,
-  "fb_post_id": "680037628515928_122200289594853578",
-  "ig_post_id": null,
+  "fb_post_id": "680037628515928_122200288526853578",
+  "fb_post_id_duplicate_from_github_actions": "680037628515928_122200289594853578",
+  "ig_post_id": "18114565285911025",
+  "ig_post_id_duplicate_from_github_actions": "18103506959095009",
+  "duplicate_publish_note": "Il push del carosello su main ha fatto scattare il workflow GitHub Actions 'Pubblica Carosello su Meta' (run 49504827822), che ha ripubblicato lo stesso carosello su Facebook e Instagram in modo indipendente dalla pubblicazione manuale del PASS 6. Risultato: 2 post Facebook duplicati e 2 post Instagram duplicati attualmente live. Il passo Threads del workflow è fallito per token Threads scaduto (scaduto il 12 nov 2026).",
   "th_post_id": null,
   "images": [
     "public/carousels/2026-12-15-leggenda-munaciello-10-slide/slide-01.png",

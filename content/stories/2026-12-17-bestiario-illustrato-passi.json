@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-17",
+  "slug": "bestiario-illustrato-passi",
+  "category": "DIETRO LE QUINTE",
+  "hook": "Come costruisco un bestiario illustrato passo dopo passo",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Come nasce un bestiario illustrato",
+      "subtitle": "Dalla ricerca al disegno: i veri passaggi dietro ogni mostro"
+    },
+    {
+      "type": "content",
+      "text": "Tutto parte dalla ricerca: leggo fonti di folklore regionale, non invento i mostri. Ogni creatura ha una fonte storica o popolare."
+    },
+    {
+      "type": "content",
+      "text": "I bestiari illustrati esistono da quasi 1800 anni: nascono dal Physiologus, testo greco del II-III secolo d.C."
+    },
+    {
+      "type": "content",
+      "text": "Lo schema è sempre lo stesso: prima la descrizione del comportamento della creatura, poi il suo significato."
+    },
+    {
+      "type": "content",
+      "text": "Nei manoscritti medievali scriba e miniatore lavoravano insieme: il testo guidava il disegno, non il contrario."
+    },
+    {
+      "type": "content",
+      "text": "Scrivo prima la scheda del mostro: nome, regione, periodo storico, varianti. Solo dopo arriva lo schizzo."
+    },
+    {
+      "type": "content",
+      "text": "Lo schizzo segue i dettagli della tradizione orale: non estetica a caso, ma coerenza con la leggenda."
+    },
+    {
+      "type": "content",
+      "text": "Rifinitura e colore arrivano solo dopo aver verificato ogni dettaglio su più fonti diverse."
+    },
+    {
+      "type": "content",
+      "text": "Un bestiario illustrato pubblicato di recente raccoglie oltre 60 creature dal mondo: il nostro si concentra solo sull'Italia."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

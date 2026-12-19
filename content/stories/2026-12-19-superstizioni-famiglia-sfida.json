@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-19",
+  "slug": "superstizioni-famiglia-sfida",
+  "category": "CHALLENGE E SFIDE",
+  "hook": "Sfida: trova 5 superstizioni italiane nella tua famiglia. Riuscirci?",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Sfida: 5 superstizioni nascoste in famiglia",
+      "subtitle": "Gatto nero, numero 17, sale versato... quante ne riconosci?"
+    },
+    {
+      "type": "content",
+      "text": "Il gatto nero: nel Medioevo veniva associato al demonio. Si credeva vedesse nel buio e spaventasse i cavalli di notte."
+    },
+    {
+      "type": "content",
+      "text": "Il 17 porta sfortuna? In numeri romani XVII è l'anagramma di VIXI, latino per \"ho vissuto\", cioè sono morto. Paura solo italiana."
+    },
+    {
+      "type": "content",
+      "text": "Il sale versato: i Romani lo spargevano sulle città sconfitte perché non rifiorissero. Da qui l'idea che sprecarlo porti male."
+    },
+    {
+      "type": "content",
+      "text": "Il cornetto rosso nasce a Napoli: un corno portafortuna contro il malocchio, venduto ancora oggi in tutta Italia."
+    },
+    {
+      "type": "content",
+      "text": "Lo specchio rotto? Si dice porti 7 anni di sfortuna: credenza diffusa, ma senza un'origine storica certa."
+    },
+    {
+      "type": "content",
+      "text": "Perché ci crediamo ancora? Riducono l'ansia e danno un senso di controllo, spiega la Cleveland Clinic."
+    },
+    {
+      "type": "content",
+      "text": "Le impariamo da bambini: ripetute in famiglia, dice Il Post, costruiscono senza accorgercene le nostre paure."
+    },
+    {
+      "type": "content",
+      "text": "LA SFIDA: chiedi a genitori e nonni quali di queste seguono in casa. Ne trovi almeno 5? Scrivilo nei commenti!"
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

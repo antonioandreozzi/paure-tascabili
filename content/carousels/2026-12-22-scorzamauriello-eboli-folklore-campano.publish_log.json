@@ -3,9 +3,10 @@
   "slug": "scorzamauriello-eboli-folklore-campano",
   "hook": "Lo Scorzamauriello di Eboli: il folletto che la Campania conosce poco",
   "slides_count": 10,
-  "fb_post_id": "680037628515928_122201209640853578",
-  "ig_post_id": null,
+  "fb_post_id": "680037628515928_122201207966853578",
+  "ig_post_id": "18406525963203994",
   "th_post_id": null,
+  "duplicate_publish_warning": "Questo carosello e' stato pubblicato DUE VOLTE su Facebook e Instagram: una volta da questa sessione agente (fb 680037628515928_122201207966853578, ig 18406525963203994) e una volta dal workflow GitHub Actions 'Pubblica Carosello su Meta' innescato automaticamente dal push su main (fb 680037628515928_122201209640853578, ig 17925192354532942). Richiede revisione manuale per rimuovere il duplicato. Il passo Threads e' fallito in entrambi i casi: il secret THREADS_TOKEN su GitHub e' scaduto il 12 novembre 2026 (OAuthException code 190).",
   "images": [
     "public/carousels/2026-12-22-scorzamauriello-eboli-folklore-campano/slide-01.png",
     "public/carousels/2026-12-22-scorzamauriello-eboli-folklore-campano/slide-02.png",

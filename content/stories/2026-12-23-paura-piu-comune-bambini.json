@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-23",
+  "slug": "paura-piu-comune-bambini",
+  "category": "DOMANDE E SONDAGGI",
+  "hook": "Qual è la paura più comune nei bambini secondo te?",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Qual è la paura più comune nei bambini?",
+      "subtitle": "Non è quella che pensi: lo dice la psicologia dello sviluppo"
+    },
+    {
+      "type": "content",
+      "text": "La paura più diffusa non è il buio: è la separazione dai genitori, soprattutto nei primi anni di vita."
+    },
+    {
+      "type": "content",
+      "text": "Lo psicologo Peter Muris, in uno studio olandese del 2001, ha trovato che oltre il 70% dei bambini ha paure notturne."
+    },
+    {
+      "type": "content",
+      "text": "Secondo una rassegna di studi, circa il 75% dei bambini tra 4 e 12 anni racconta di avere paura di qualcosa: è normale."
+    },
+    {
+      "type": "content",
+      "text": "Le paure cambiano con l'età: i neonati temono rumori forti ed estranei, i piccoli il buio e la separazione."
+    },
+    {
+      "type": "content",
+      "text": "La paura di mostri e fantasmi crolla con la crescita: dal 76% a 4-6 anni al 5% a 10-12 anni (studio di Bauer, 1976)."
+    },
+    {
+      "type": "content",
+      "text": "Nei bambini più grandi e negli adolescenti le paure diventano sociali: giudizio altrui, fallire, essere esclusi."
+    },
+    {
+      "type": "content",
+      "text": "E per il tuo bambino o la tua bambina? Scrivici nei commenti qual è la sua paura più grande."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

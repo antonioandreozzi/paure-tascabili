@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-27",
+  "slug": "processo-guida-genitori",
+  "category": "DIETRO LE QUINTE",
+  "hook": "Il mio processo per scrivere una guida per genitori",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Come scriviamo una guida per genitori",
+      "subtitle": "Il nostro processo in 8 passi, dati alla mano"
+    },
+    {
+      "type": "content",
+      "text": "Passo 1: definiamo l'età. Le paure tipiche cambiano con la fase di sviluppo: a 3-5 anni non temono le stesse cose di un bambino di 9 anni."
+    },
+    {
+      "type": "content",
+      "text": "Passo 2: verifichiamo su fonti mediche. L'ansia da separazione, per esempio, inizia verso gli 8-9 mesi e si esaurisce entro i 2 anni (MSD Manuals)."
+    },
+    {
+      "type": "content",
+      "text": "Passo 3: tra i 3 e i 5 anni sono frequenti le paure di mostri e buio, legate alla fantasia che a quell'età non distingue bene reale e immaginario."
+    },
+    {
+      "type": "content",
+      "text": "Passo 4: separiamo le paure sane da quelle da monitorare. Sono normali se diminuiscono col tempo; vanno seguite se troppo intense o fuori contesto."
+    },
+    {
+      "type": "content",
+      "text": "Passo 5: niente giudizi. Lo psicologo Lawrence Cohen ricorda che per un bambino ogni paura è reale e valida, anche se a noi sembra assurda."
+    },
+    {
+      "type": "content",
+      "text": "Passo 6: usiamo il gioco. Disegnare il mostro o drammatizzarlo: i canali simbolici aiutano i bambini a elaborare la paura più delle parole."
+    },
+    {
+      "type": "content",
+      "text": "Passo 7: suggeriamo piccoli passi. L'American Academy of Pediatrics consiglia l'esposizione graduale, con una lode a ogni piccolo progresso."
+    },
+    {
+      "type": "content",
+      "text": "Passo 8: segnaliamo quando serve uno specialista: mal di pancia o mal di testa senza causa, attacchi di panico, paura che blocca la vita quotidiana."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

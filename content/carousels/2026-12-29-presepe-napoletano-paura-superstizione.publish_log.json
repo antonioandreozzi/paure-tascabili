@@ -4,8 +4,10 @@
   "hook": "Lo sapevi? Il presepe napoletano nasconde un lato di paura e superstizione che in pochi conoscono",
   "slides_count": 10,
   "fb_post_id": "680037628515928_122202067178853578",
-  "ig_post_id": null,
+  "ig_post_id": "18125952818055060",
   "th_post_id": null,
+  "threads_error": "Pubblicazione Threads fallita: 'Error validating access token: Session has expired on Thursday, 12-Nov-26 06:47:14 PST' (OAuthException, code 190). Il secret THREADS_TOKEN del repository e' scaduto dal 12 novembre 2026 (47 giorni) e va rigenerato: nessun carosello ha pubblicato su Threads da allora.",
+  "note": "Pubblicato una sola volta su Facebook e Instagram: la sessione schedulata non ha eseguito il PASS 6 manuale per evitare la doppia pubblicazione gia' osservata nei caroselli precedenti (vedi log del 15, 19, 22 e 26/12/2026); solo il workflow GitHub Actions 'Pubblica Carosello su Meta', innescato dal push, ha pubblicato. L'ig_post_id e il threads_error sono stati aggiunti manualmente perche' lo step 'Aggiorna log con IG post ID' del workflow e' stato saltato quando il job e' fallito sul passo Threads.",
   "images": [
     "public/carousels/2026-12-29-presepe-napoletano-paura-superstizione/slide-01.png",
     "public/carousels/2026-12-29-presepe-napoletano-paura-superstizione/slide-02.png",

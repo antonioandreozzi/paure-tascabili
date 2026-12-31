@@ -1,6 +1,6 @@
 # Redirect vecchie URL WordPress → sito nuovo
 /filosofia/                              /blog                301
-/storytelling-educativo-per-bambini/     /blog                301
+/storytelling-educativo-per-bambini/     /risorse-gratuite                301
 /category/storie-educative/              /blog                301
 /category/*                              /blog                301
 /tag/scrittura-nei-bambini/              /blog                301
@@ -8,4 +8,14 @@
 /2025/08/02/                             /blog                301
 /2025/*                                  /blog                301
 /2026/*                                  /blog                301
-/il-leggendario/                         /                    301
+/il-leggendario/                         /leggendario                    301
+
+# Articoli rimossi con un equivalente attuale
+/il-diario-del-coraggio-scrivere-e-crescere /risorse-gratuite 301
+/il-diario-del-coraggio-scrivere-e-crescere/ /risorse-gratuite 301
+/blog/diario-coraggio-scrivere-crescere /risorse-gratuite 301
+/blog/diario-coraggio-scrivere-crescere/ /risorse-gratuite 301
+/4-racconti-per-bambini-sulle-buone-abitudini /risorse-gratuite 301
+/4-racconti-per-bambini-sulle-buone-abitudini/ /risorse-gratuite 301
+/blog/capodanno-buttare-via-vecchio-riti-purificazione-folklore-italiano /blog/capodanno-italiano-riti-fuoco-paure-folklore 301
+/blog/capodanno-buttare-via-vecchio-riti-purificazione-folklore-italiano/ /blog/capodanno-italiano-riti-fuoco-paure-folklore 301

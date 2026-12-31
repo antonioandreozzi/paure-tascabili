@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-31",
+  "slug": "invia-insegnante-folklore",
+  "category": "INVITI ALL'AZIONE",
+  "hook": "Invia a un insegnante che ama il folklore",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Invialo a un insegnante che ama il folklore",
+      "subtitle": "3 fatti veri sulle fiabe italiane, perfetti per la classe"
+    },
+    {
+      "type": "content",
+      "text": "Giuseppe Pitrè, nato a Palermo nel 1841, fu il primo a raccogliere sistematicamente le fiabe popolari siciliane, già nel 1875."
+    },
+    {
+      "type": "content",
+      "text": "La sua opera è paragonata per importanza a quella dei fratelli Grimm: salvò un patrimonio orale che rischiava di sparire."
+    },
+    {
+      "type": "content",
+      "text": "Nel 1956 Italo Calvino raccolse 200 fiabe regionali in 'Fiabe italiane', attingendo anche al lavoro di Pitrè in Sicilia."
+    },
+    {
+      "type": "content",
+      "text": "Una ricerca dell'Università del South Australia mostra che le fiabe aiutano i bambini a sviluppare empatia e cooperazione."
+    },
+    {
+      "type": "content",
+      "text": "Secondo alcuni studiosi, affrontare temi come la paura dentro una fiaba è più sicuro che parlarne a tu per tu: il simbolo protegge."
+    },
+    {
+      "type": "content",
+      "text": "Per questo il folklore regionale italiano è materiale perfetto per le lezioni di italiano, storia e geografia."
+    },
+    {
+      "type": "content",
+      "text": "Conosci un insegnante che ama le storie di paura e tradizione? Inviagli questo post: può portarlo in classe domani stesso."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}

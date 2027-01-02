@@ -4,8 +4,9 @@
   "hook": "5 errori da evitare quando tuo figlio torna a scuola dopo le vacanze di Natale",
   "slides_count": 10,
   "fb_post_id": "680037628515928_122202562544853578",
-  "ig_post_id": null,
+  "ig_post_id": "17930460567445655",
   "th_post_id": null,
+  "duplicate_publish_warning": "Pubblicazione duplicata: la GitHub Action 'Pubblica Carosello su Meta' si è attivata automaticamente al push del JSON e ha ripetuto l'intera pipeline in parallelo all'esecuzione manuale di questo task pianificato. Risultato: 2 post Facebook (680037628515928_122202561416853578 e 680037628515928_122202562544853578) e 2 post Instagram (17930460567445655 e 17989908867135189) live con lo stesso identico contenuto. Richiede intervento manuale per rimuovere i duplicati.",
   "images": [
     "public/carousels/2027-01-02-errori-rientro-scuola-vacanze-natale/slide-01.png",
     "public/carousels/2027-01-02-errori-rientro-scuola-vacanze-natale/slide-02.png",

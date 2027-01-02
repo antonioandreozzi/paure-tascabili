@@ -1,0 +1,49 @@
+{
+  "date": "2027-01-02",
+  "slug": "amico-immaginario-bambini",
+  "category": "DOMANDE E SONDAGGI",
+  "hook": "Tuo figlio ha un amico immaginario? Raccontami",
+  "slides": [
+    {
+      "type": "cover",
+      "title": "Tuo figlio ha un amico immaginario?",
+      "subtitle": "Raccontacelo nei commenti, intanto ecco cosa dice la ricerca"
+    },
+    {
+      "type": "content",
+      "text": "Due bambini su tre hanno avuto un amico immaginario entro i 7 anni, secondo lo studio di Taylor e Carlson (2004)."
+    },
+    {
+      "type": "content",
+      "text": "Tra i 3-4 anni il 52% sceglie un oggetto personificato (peluche, bambola); il 48% un amico invisibile."
+    },
+    {
+      "type": "content",
+      "text": "A 6-7 anni cambia: il 67% ha un amico invisibile, solo il 33% un oggetto con un'identità propria."
+    },
+    {
+      "type": "content",
+      "text": "Il 57% degli amici immaginari dei bambini in età scolare è umano, il 41% è un animale."
+    },
+    {
+      "type": "content",
+      "text": "Fino ai 4 anni le bambine ne hanno di più; a 7 anni i maschi recuperano e sono alla pari."
+    },
+    {
+      "type": "content",
+      "text": "La psicologa Marjorie Taylor (Univ. dell'Oregon) lo collega a creatività e regolazione emotiva, non a disagio."
+    },
+    {
+      "type": "content",
+      "text": "Uno studio dell'Università di Valencia (2016) lo associa a maggiore empatia nei bambini di 4-6 anni."
+    },
+    {
+      "type": "content",
+      "text": "Allarme solo se genera paura, ansia o isolamento sociale: in quel caso meglio sentire un esperto."
+    },
+    {
+      "type": "cta",
+      "text": "Seguici su @pauretascabili_libri per scoprire le leggende del folklore italiano ogni giorno"
+    }
+  ]
+}
